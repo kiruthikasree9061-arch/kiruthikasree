@@ -1,0 +1,541 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kiruthika Sree — Full Stack Developer Portfolio 2026</title>
+  <meta name="description" content="Portfolio of Kiruthika Sree — Full Stack Developer & B.E. Computer Science and Engineering student based in Salem, India." />
+  <meta property="og:title" content="Kiruthika Sree — Full Stack Developer Portfolio 2026" />
+  <meta property="og:description" content="Full Stack Developer & 3rd-year B.E. CSE student crafting responsive web applications and MERN stack solutions." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="SITE_URL" />
+  <meta property="og:image" content="SITE_URL/assets/profile.jpg" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23040202'/%3E%3Cpath d='M6 25L11 7h5l-5 18H6z' fill='%23ffffff'/%3E%3Cpath d='M14 16l7-9h6l-7 9 7 9h-6l-7-9z' fill='%23ff4500'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Cinzel:wght@500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Ambient Fiery Embers Canvas -->
+  <canvas id="emberCanvas" class="ember-canvas" aria-hidden="true"></canvas>
+
+  <!-- ==================== TOP NAVIGATION BAR ==================== -->
+  <header class="navbar-wrapper" id="navbarWrapper">
+    <nav class="navbar container" aria-label="Primary Navigation">
+      <a href="#home" class="brand-logo" aria-label="Kiruthika Sree Home">
+        <svg class="brand-monogram" viewBox="0 0 42 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <path d="M4 28L12 4H21L13 28H4Z" fill="#FFFFFF"/>
+          <path d="M18 16L29 4H39L26 17L37 28H27L18 16Z" fill="#FF4500"/>
+        </svg>
+        <div class="brand-text">
+          <span class="brand-name">KIRUTHIKA</span>
+          <span class="brand-sub">DEVELOPER</span>
+        </div>
+      </a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link active" data-section="home">HOME</a></li>
+        <li><a href="#about" class="nav-link" data-section="about">ABOUT</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">SKILLS</a></li>
+        <li><a href="#work" class="nav-link" data-section="work">WORK</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">CONTACT</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <a href="#contact" class="lets-talk-btn">
+          <span>LET'S TALK</span>
+          <span class="status-dot" aria-hidden="true"></span>
+        </a>
+        <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- ==================== HERO SECTION (SOLAR ECLIPSE) ==================== -->
+    <section id="home" class="hero-section">
+      <div class="hero-nebula" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Left Column: Content & Conversion Stack -->
+        <div class="hero-content">
+          <div class="eyebrow reveal reveal-up">
+            <span class="eyebrow-dot"></span>
+            <span>HEY I AM <strong class="accent-orange">KIRUTHIKA</strong></span>
+          </div>
+
+          <h1 class="hero-headline reveal reveal-up" style="--delay: 80ms;">
+            <span>I BUILD</span>
+            <span>APPLICATIONS</span>
+            <span>THAT <span class="accent-orange">INSPIRE</span></span>
+          </h1>
+
+          <p class="hero-bio reveal reveal-up" style="--delay: 160ms;">
+            I'm a Full Stack Developer &amp; 3rd-year B.E. CSE student crafting responsive web applications,
+            MERN stack solutions, and clean digital experiences that make impact.
+          </p>
+
+          <div class="hero-cta-row reveal reveal-up" style="--delay: 240ms;">
+            <a href="#work" class="btn-view-work">
+              <span class="btn-work-label">VIEW WORK</span>
+              <span class="btn-work-cutout" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="7" y1="17" x2="17" y2="7"/>
+                  <polyline points="7 7 17 7 17 17"/>
+                </svg>
+              </span>
+            </a>
+
+            <button class="btn-showreel" id="openResumeBtn" type="button">
+              <span class="play-ring" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="#FF4500">
+                  <polygon points="8,5 19,12 8,19" />
+                </svg>
+              </span>
+              <span class="showreel-label">VIEW RESUME</span>
+            </button>
+          </div>
+
+          <!-- Inline Metrics Strip -->
+          <div class="hero-metrics reveal reveal-up" style="--delay: 320ms;">
+            <div class="metric-box">
+              <svg class="metric-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+                <polyline points="2 12 12 17 22 12"/>
+                <polyline points="2 17 12 22 22 17"/>
+              </svg>
+              <div class="metric-num"><span class="counter" data-target="7.94" data-decimals="2">7.94</span></div>
+              <div class="metric-label">CGPA / 10</div>
+            </div>
+
+            <div class="metric-box">
+              <svg class="metric-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                <circle cx="9" cy="7" r="4"/>
+                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+              </svg>
+              <div class="metric-num"><span class="counter" data-target="3" data-decimals="0">3</span>+</div>
+              <div class="metric-label">PROJECTS</div>
+            </div>
+
+            <div class="metric-box">
+              <svg class="metric-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+                <circle cx="12" cy="8" r="6"/>
+                <path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/>
+              </svg>
+              <div class="metric-num"><span class="counter" data-target="2" data-decimals="0">2</span>x</div>
+              <div class="metric-label">FIRST PRIZE</div>
+            </div>
+          </div>
+
+          <!-- Bottom-Left Monochrome Tech Strip -->
+          <div class="trusted-strip reveal reveal-up" style="--delay: 400ms;">
+            <p class="trusted-heading">CORE TECHNOLOGIES &amp; TOOLS</p>
+            <div class="trusted-icons">
+              <span class="tech-mono-badge" title="React.js">React</span>
+              <span class="tech-mono-badge" title="Node.js">Node</span>
+              <span class="tech-mono-badge" title="MongoDB">MongoDB</span>
+              <span class="tech-mono-badge" title="JavaScript">JS</span>
+              <span class="tech-mono-badge" title="PHP">PHP</span>
+              <span class="tech-mono-badge" title="GitHub">GitHub</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Column: Solar Eclipse Halo & Portrait Composition -->
+        <div class="hero-eclipse-stage" id="eclipseStage">
+          <div class="eclipse-corona"></div>
+          <div class="eclipse-ring"></div>
+
+          <!-- Glowing Crystal Shards (CSS geometric shards) -->
+          <div class="shard shard-1" aria-hidden="true"></div>
+          <div class="shard shard-2" aria-hidden="true"></div>
+          <div class="shard shard-3" aria-hidden="true"></div>
+
+          <div class="portrait-container">
+            <img src="assets/profile.jpg" alt="Kiruthika Sree — Full Stack Developer" class="eclipse-portrait" />
+          </div>
+        </div>
+      </div>
+
+      <!-- Right-Edge Vertical Annotation & Bokeh Orbs -->
+      <div class="edge-vertical-rail" aria-hidden="true">
+        <span class="bokeh-orb"></span>
+        <span class="vertical-caption">CODE THAT SPEAKS</span>
+        <span class="bokeh-orb"></span>
+      </div>
+
+      <!-- Bottom-Right Corner Stacked Text -->
+      <div class="corner-impact" aria-hidden="true">
+        <span>CREATING</span>
+        <span>IMPACT THROUGH</span>
+        <span>CODE</span>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT & EDUCATION SECTION ==================== -->
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-kicker">WHO I AM</span>
+          <h2 class="section-title">ABOUT <span class="accent-orange">ME</span></h2>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-card reveal reveal-left">
+            <h3>Academic &amp; Developer Profile</h3>
+            <p>
+              I am a motivated third-year B.E. Computer Science and Engineering student at
+              <strong>Mahendra Engineering College for Women</strong> (Expected 2028), based in
+              <strong>Salem, Tamil Nadu</strong>. With an academic CGPA of <strong>7.94/10</strong>,
+              I am actively seeking a Full Stack / Web Development internship to strengthen my practical
+              software engineering skills and contribute to real-world products.
+            </p>
+            <div class="lang-pills">
+              <span>Tamil</span>
+              <span>English</span>
+              <span>Kannada</span>
+            </div>
+          </div>
+
+          <div class="edu-stack reveal reveal-right">
+            <div class="edu-item">
+              <span class="edu-year">Expected 2028 · 3rd Year</span>
+              <h4>B.E. Computer Science and Engineering</h4>
+              <p>Mahendra Engineering College for Women · CGPA: 7.94 / 10</p>
+            </div>
+            <div class="edu-item">
+              <span class="edu-year">Tamil Nadu State Board</span>
+              <h4>Higher Secondary Education (HSE)</h4>
+              <p>Score: 62.83%</p>
+            </div>
+            <div class="edu-item">
+              <span class="edu-year">Tamil Nadu State Board</span>
+              <h4>Secondary School Leaving Certificate (SSLC)</h4>
+              <p>Score: 72.80%</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS SECTION ==================== -->
+    <section id="skills" class="section skills-section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-kicker">CAPABILITIES</span>
+          <h2 class="section-title">TECHNICAL <span class="accent-orange">SKILLS</span></h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="fiery-card reveal reveal-up">
+            <span class="card-index">01</span>
+            <h3>Web Development</h3>
+            <p>Semantic markup, responsive layouts, and interactive client-side scripting.</p>
+            <div class="chip-row">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>JavaScript</span>
+            </div>
+          </article>
+
+          <article class="fiery-card reveal reveal-up" style="--delay: 90ms;">
+            <span class="card-index">02</span>
+            <h3>Frameworks &amp; Runtime</h3>
+            <p>Component-driven UI engineering and RESTful backend API development.</p>
+            <div class="chip-row">
+              <span>React.js</span>
+              <span>Node.js</span>
+              <span>Express.js</span>
+            </div>
+          </article>
+
+          <article class="fiery-card reveal reveal-up" style="--delay: 180ms;">
+            <span class="card-index">03</span>
+            <h3>Database &amp; Languages</h3>
+            <p>Document databases, server-side scripting, and foundational programming.</p>
+            <div class="chip-row">
+              <span>MongoDB</span>
+              <span>PHP</span>
+              <span>Python (Basic)</span>
+            </div>
+          </article>
+
+          <article class="fiery-card reveal reveal-up" style="--delay: 270ms;">
+            <span class="card-index">04</span>
+            <h3>Developer Tools</h3>
+            <p>Version control, team repository collaboration, and modern IDE workflows.</p>
+            <div class="chip-row">
+              <span>GitHub</span>
+              <span>Visual Studio Code</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== WORK, PROJECTS & ACHIEVEMENTS SECTION ==================== -->
+    <section id="work" class="section work-section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-kicker">PORTFOLIO &amp; EXPERIENCE</span>
+          <h2 class="section-title">FEATURED <span class="accent-orange">WORK</span></h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="fiery-card project-card reveal reveal-up">
+            <div class="project-meta">
+              <span class="project-tag">TEAM PROJECT · 4 WEEKS</span>
+              <span class="project-stack-pill">PHP</span>
+            </div>
+            <h3>BusBuddy – Bus Management Application</h3>
+            <p>
+              Contributed to a team-based bus management web application developed over a four-week period.
+              Maintained project code and prepared final submission workflows through GitHub.
+            </p>
+            <div class="chip-row">
+              <span>PHP</span>
+              <span>GitHub</span>
+              <span>Team Collaboration</span>
+            </div>
+          </article>
+
+          <article class="fiery-card project-card reveal reveal-up" style="--delay: 100ms;">
+            <div class="project-meta">
+              <span class="project-tag">FULL STACK WEB APP</span>
+              <span class="project-stack-pill">MERN</span>
+            </div>
+            <h3>MERN To-Do Task Manager</h3>
+            <p>
+              Implemented full task-management operations supporting add, view, edit, and delete actions,
+              alongside pending and completed task status tracking.
+            </p>
+            <div class="chip-row">
+              <span>MongoDB</span>
+              <span>Express.js</span>
+              <span>React.js</span>
+              <span>Node.js</span>
+            </div>
+          </article>
+
+          <article class="fiery-card project-card reveal reveal-up" style="--delay: 200ms;">
+            <div class="project-meta">
+              <span class="project-tag">MINI PROJECT</span>
+              <span class="project-stack-pill">CRUD</span>
+            </div>
+            <h3>Expense Tracker</h3>
+            <p>
+              Worked on expense management features including add, view, edit, and delete operations,
+              category-wise organization, total calculation, search, and filtering.
+            </p>
+            <div class="chip-row">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>JavaScript</span>
+              <span>Search &amp; Filter</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Achievements & Workshops Row -->
+        <div class="achievements-grid">
+          <article class="fiery-card award-card reveal reveal-left">
+            <span class="award-badge">AWARDS · INTELLI-GENZ 2K26</span>
+            <h3>2x First Prize Winner</h3>
+            <ul class="award-list">
+              <li>First Prize in Paper Presentation — <em>"AI-Based Accident Prediction and Road Safety."</em></li>
+              <li>First Prize in Mystery Box.</li>
+            </ul>
+          </article>
+
+          <article class="fiery-card award-card reveal reveal-right">
+            <span class="award-badge">WORKSHOP · 24 SEP 2026</span>
+            <h3>AI-Powered Full Stack Development Workshop</h3>
+            <p>
+              Participated at <strong>Excel Engineering College</strong> on 24 September 2026,
+              building modern AI-assisted full-stack web applications.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-header reveal reveal-up">
+          <span class="section-kicker">INTERNSHIPS &amp; COLLABORATION</span>
+          <h2 class="section-title">LET'S <span class="accent-orange">TALK</span></h2>
+        </div>
+
+        <div class="contact-grid">
+          <div class="fiery-card contact-info reveal reveal-left">
+            <h3>Direct Contact</h3>
+            <p class="contact-sub">
+              Actively seeking an internship opportunity to contribute to real-world web &amp; full-stack projects.
+            </p>
+
+            <div class="contact-list">
+              <div class="contact-row">
+                <span class="contact-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/>
+                    <polyline points="22,6 12,13 2,6"/>
+                  </svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-key">EMAIL</span>
+                  <a href="mailto:Kiruthikasree9061@gmail.com">Kiruthikasree9061@gmail.com</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+                  </svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-key">PHONE</span>
+                  <a href="tel:+917904042283">+91 7904042283</a>
+                </div>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon-box" aria-hidden="true">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                    <circle cx="12" cy="10" r="3"/>
+                  </svg>
+                </span>
+                <div class="contact-meta">
+                  <span class="contact-key">LOCATION</span>
+                  <span>Salem, Tamil Nadu, India</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-cta-row">
+              <a href="https://wa.me/917904042283" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12.03 2C6.5 2 2 6.5 2 12.03c0 1.77.46 3.5 1.34 5.02L2 22l5.09-1.33A9.96 9.96 0 0 0 12.03 22C17.55 22 22 17.5 22 11.97 22 6.45 17.55 2 12.03 2zm5.84 14.23c-.25.7-1.44 1.34-2 1.42-.52.08-1.18.11-1.91-.12-.45-.14-1.02-.34-1.75-.66-3.08-1.33-5.09-4.44-5.24-4.65-.15-.21-1.25-1.66-1.25-3.17s.79-2.25 1.07-2.55c.28-.3.61-.38.82-.38.2 0 .41 0 .59.01.19.01.44-.07.69.53.25.6.86 2.1.93 2.25.08.15.13.33.03.53-.1.21-.15.33-.3.51-.15.18-.32.4-.46.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.11 1.17 1.04 2.15 1.36 2.46 1.51.3.15.48.13.66-.08.18-.21.76-.88.96-1.18.2-.3.41-.25.69-.15.28.1 1.79.84 2.1.99.3.15.51.23.58.36.08.13.08.75-.17 1.45z"/>
+                </svg>
+                <span>CHAT ON WHATSAPP</span>
+              </a>
+
+              <div class="social-icon-links">
+                <a href="https://github.com/kiruthikasree" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="GitHub Profile" title="GitHub">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0 1 12 6.844a9.59 9.59 0 0 1 2.504.337c1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0 0 22 12.017C22 6.484 17.522 2 12 2z"/>
+                  </svg>
+                </a>
+                <a href="https://www.linkedin.com/in/kiruthikasree" target="_blank" rel="noopener noreferrer" class="social-btn" aria-label="LinkedIn Profile" title="LinkedIn">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                    <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="fiery-card contact-form reveal reveal-right" id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+            <h3>Send a Message</h3>
+            <input type="hidden" name="access_key" value="MY_ACCESS_KEY" />
+            <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1" autocomplete="off" />
+            <div class="field">
+              <label for="senderName">YOUR NAME</label>
+              <input type="text" id="senderName" name="name" placeholder="Recruiter / Hiring Manager" required />
+            </div>
+            <div class="field">
+              <label for="senderEmail">YOUR EMAIL</label>
+              <input type="email" id="senderEmail" name="email" placeholder="name@company.com" required />
+            </div>
+            <div class="field">
+              <label for="senderMessage">MESSAGE</label>
+              <textarea id="senderMessage" name="message" rows="4" placeholder="Let's discuss an internship or project..." required></textarea>
+            </div>
+            <button type="submit" class="btn-view-work full-submit">
+              <span class="btn-work-label">SEND MESSAGE</span>
+              <span class="btn-work-cutout" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+              </span>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>© 2026 <span class="accent-orange">KIRUTHIKA SREE</span> · FULL STACK DEVELOPER PORTFOLIO</p>
+      <a href="#home" class="back-top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <!-- ==================== RESUME MODAL ==================== -->
+  <div class="modal-backdrop" id="resumeModal" aria-hidden="true" role="dialog" aria-labelledby="resumeModalTitle">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="resumeModalTitle">KIRUTHIKA SREE — RESUME</h2>
+        <div class="modal-actions">
+          <button class="btn-print" id="printResumeBtn" type="button">PRINT / SAVE PDF</button>
+          <button class="modal-close" id="closeResumeBtn" aria-label="Close Resume Modal">&times;</button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <div class="resume-sheet">
+          <div class="resume-head">
+            <h3>KIRUTHIKA SREE</h3>
+            <p>SALEM • Kiruthikasree9061@gmail.com • +91 7904042283</p>
+          </div>
+          <p class="resume-summary">
+            Motivated third-year B.E. Computer Science and Engineering student with an interest in Full Stack Development and web application development. Familiar with web technologies and project-based development, with an academic CGPA of 7.94/10. Actively seeking an internship opportunity to strengthen practical software development skills and contribute to real-world projects.
+          </p>
+          <div class="resume-block">
+            <h4>EDUCATION</h4>
+            <ul>
+              <li><strong>B.E. Computer Science and Engineering</strong> — Expected 2028 | Currently pursuing, 3rd Year | CGPA: 7.94/10 (Mahendra Engineering College for Women)</li>
+              <li><strong>Higher Secondary Education (HSE)</strong> — 62.83% (Tamil Nadu State Board)</li>
+              <li><strong>Secondary School Leaving Certificate (SSLC)</strong> — 72.80% (Tamil Nadu State Board)</li>
+            </ul>
+          </div>
+          <div class="resume-block">
+            <h4>TECHNICAL SKILLS</h4>
+            <p><strong>Web:</strong> HTML, CSS, JavaScript | <strong>Frameworks &amp; Runtime:</strong> React.js, Node.js | <strong>Database:</strong> MongoDB | <strong>Languages:</strong> PHP, Python (basic) | <strong>Tools:</strong> GitHub, Visual Studio Code</p>
+          </div>
+          <div class="resume-block">
+            <h4>PROJECTS</h4>
+            <ul>
+              <li><strong>BusBuddy – Bus Management Application (PHP):</strong> Team-based project completed over a four-week period; maintained and submitted through GitHub.</li>
+              <li><strong>MERN To-Do Task Manager (MongoDB, Express.js, React.js, Node.js):</strong> Implemented add, view, edit, and delete operations with pending and completed task tracking.</li>
+              <li><strong>Expense Tracker (Mini Project):</strong> Add, view, edit, and delete expense operations, category-wise organization, total calculation, search, and filtering.</li>
+            </ul>
+          </div>
+          <div class="resume-block">
+            <h4>ACHIEVEMENTS &amp; WORKSHOPS</h4>
+            <ul>
+              <li><strong>INTELLI-GENZ 2K26:</strong> First Prize in Paper Presentation ("AI-Based Accident Prediction and Road Safety.") &amp; First Prize in Mystery Box.</li>
+              <li><strong>Workshop:</strong> AI-Powered Full Stack Development Workshop at Excel Engineering College (24 September 2026).</li>
+            </ul>
+          </div>
+          <div class="resume-block">
+            <h4>LANGUAGES</h4>
+            <p>Tamil, English, Kannada</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
