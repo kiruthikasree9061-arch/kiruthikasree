@@ -1,4 +1,4 @@
-# Kiruthika Sree — Full Stack Developer Portfolio (2026)
+# Kiruthika Sree — Full Stack Developer Portfolio
 
 Personal developer portfolio showcasing academic & full-stack projects, technical skills, education, and achievements.
 
